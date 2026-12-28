@@ -34,7 +34,17 @@
       "Bash(tree*)",
       "Bash(git push -u origin sprint/*)",
       "Bash(git push origin sprint/*)",
-      "Bash(bash scripts/housekeeping.sh*)"
+      "Bash(bash scripts/housekeeping.sh*)",
+      "WebSearch",
+      "mcp__claude_ai_Claude_Docs__update",
+      "WebFetch(domain:anuvaad.org.in)",
+      "WebFetch(domain:pmc.ncbi.nlm.nih.gov)",
+      "mcp__claude_ai_Claude_Docs__read",
+      "Bash(npm view *)",
+      "Bash(gh label *)",
+      "Bash(gh issue *)",
+      "Bash(wc -l docs/04-architecture/architecture.md docs/04-architecture/adr/*.md)",
+      "WebFetch(domain:resend.com)"    
     ],
     "deny": [
       "Bash(git push --force*)",
