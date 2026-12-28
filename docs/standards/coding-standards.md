@@ -56,7 +56,7 @@
 - Avoid N+1 queries; batch and paginate; index columns used in filters/joins.
 - No unbounded loops/collections over external data; stream large payloads.
 - Cache only with a defined invalidation strategy and TTL.
-- Budgets: p95 API latency ≤ 300 ms for local reads and writes (diary, food search in the Personal and Public databases); external food search (USDA / Open Food Facts) ≤ 3 s; page LCP ≤ 2.5 s on 4G mobile; INP ≤ 200 ms; CLS ≤ 0.1; initial JS ≤ 200 KB gzipped per route; memory per instance ≤ 512 MB. Cold starts after the database has gone idle are excluded and tracked separately (target ≤ 3 s).
+- Budgets: p95 API latency ≤ 300 ms for reads and writes; page LCP ≤ 2.5 s on 4G mobile; INP ≤ 200 ms; CLS ≤ 0.1; initial JS ≤ 200 KB gzipped per route; memory per instance ≤ 512 MB. Cold starts after the database has gone idle are excluded and tracked separately (target ≤ 3 s).
 
 ## 8. Documentation
 
