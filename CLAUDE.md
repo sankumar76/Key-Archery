@@ -28,7 +28,7 @@ them) follows the rules in this file. Role-specific behaviour lives in
 | Build command         | `npm run build` (`next build`, standalone output); container: `docker build -t key-archery .`                                                                                                                                                                                                |
 | Type-check command    | `npm run typecheck` (`tsc --noEmit`)                                                                                                                                                                                                                                                         |
 | Branching model       | Trunk-based on `main`: short-lived branches `feat/<story-id>` / `fix/<story-id>` (e.g. `feat/KEY-012`), PR into `main` with CI green (lint, typecheck, test, build), squash merge. `main` auto-deploys to staging; a tagged release (`v1.x.x`) deploys to production after Santhosh approves |
-| Ticketing system      | `docs/05-backlog` is the source of truth (one markdown file per story, IDs `KEY-001`, `KEY-002`, …)                                                                                                                                                                                          |
+| Ticketing system      | Jira project `KEY` is the source of truth for epics, stories and defects (see §7.1)                                                                                                                                                                                                          |
 
 ### 1a. Delivery & Integration Profile
 
